@@ -6,17 +6,15 @@ glassy, organic.
 
 By Joel Eaton.
 
-macOS Apple Silicon (M1/M2/M3/M4), macOS 11 or later.
+macOS Apple Silicon (M1/M2/M3/M4), macOS 15 or later.
 Ships as **Audio Unit**, **VST3**, and **Standalone**.
 
 ---
 
 ## Download
 
-Grab the latest build from **[Releases](https://github.com/joeleaton/tides/releases)**.
-
-Direct link to the current version:
-**[Tides-1.4.zip](https://github.com/joeleaton/tides/releases/download/v1.4/Tides-1.4.zip)**
+Get Tides free from **[joeleaton.co.uk](https://joeleaton.co.uk/projects/tides/)**.
+Enter your email at the checkout and you'll be sent the download link.
 
 Unzip and read the bundled README for install instructions.
 
